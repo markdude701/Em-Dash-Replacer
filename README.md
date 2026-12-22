@@ -11,7 +11,7 @@ The extension now installs and remains installed until you restart Firefox.
 
 Alternatively, you can run the extension from the command line using the [web-ext](https://extensionworkshop.com/documentation/develop/getting-started-with-web-ext/) tool.
 
-You can permanently install unsigned extensions on [Developer Edition](https://aurora.mozilla.org/) by changing xpinstall.signatures.required to false in [about:config](https://support.mozilla.org/en-US/kb/about-config-editor-firefox).
+You can permanently install unsigned extensions on [Developer Edition](https://aurora.mozilla.org/), ESR, Waterfox, or Firefox Nightly, by changing xpinstall.signatures.required to false in [about:config](https://support.mozilla.org/en-US/kb/about-config-editor-firefox).
 
 References / Text from: 
 - https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_first_WebExtension
