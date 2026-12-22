@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "EmDashRemover",
+  "version": "1.0",
+
+  "description": "Replaced all 'em-dashes' with hyphens",
+  "permissions": [
+      "activeTab",
+      "scripting"
+  ],
+    
+  "action":{
+    "default_popup" : "popup.html"
+  },
+  "background" : {
+    "scripts" : ["background.js"]
+  }
+}
